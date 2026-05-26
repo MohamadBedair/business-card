@@ -1,0 +1,26 @@
+.card {
+    display: flex;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #fdf0d5;
+    width: 400px;
+    border-bottom: 5px solid #003049;
+    border-radius: 10px;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+body {
+    color: #780000;
+    font-family: 'Arial', sans-serif;
+}
+img {
+    width: 100px;
+    height: 120px;
+    margin: auto;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
